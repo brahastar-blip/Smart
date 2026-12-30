@@ -1,1 +1,1 @@
-https://rtouhrjqpjzlpatepzze.supabase.co
+export const sb_publishable =sb_publishable_Letj9XHEfI_g30OvXqbapg_F-7SXx8f
